@@ -47,7 +47,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Felixzijunliang&theme=tokyo-night&hide_border=true&area=true" width="850" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Felixzijunliang&theme=tokyo-night&hide_border=true&area=true" width="850" alt="GitHub Activity Graph" />
 </div>
 
 
